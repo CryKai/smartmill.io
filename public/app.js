@@ -256,7 +256,7 @@ function ov(c) {
           .join("")}</div></div>`,
     ).join(
       "",
-    )}</div><p style="font-size:12px;color:var(--mu);margin:10px 0 0">Farbe links: grün läuft · gelb KI-Warnung · blau Wartung gebucht · rot Stillstand. Zahl: Betriebsstunden im Monat.</p><div class="dt">${d}</div></div>` +
+    )}</div><p style="font-size:12px;color:var(--mu);margin:10px 0 0">Punkt: grün läuft · gelb KI-Warnung · blau Wartung gebucht · rot Stillstand. Zahl: Betriebsstunden im Monat.</p><div class="dt">${d}</div></div>` +
     `<details open><summary>So entsteht die Ersparnis der gesamten Flotte</summary><p>Kauf (alle ${P.n} Maschinen): <b>${f(c.buy)}</b> pro Monat · SmartMill: <b>${f(c.abo)}</b> pro Monat (Nutzung ${f(c.use)} + Restrisiko Stillstand ${f(c.abo - c.use)})</p><p>Ersparnis = ${f(c.buy)} − ${f(c.abo)} = <b class="${c.sav < 0 ? "er" : "ok"}">${f(c.sav)}</b> pro Monat, also ${f(c.sav * 12)} pro Jahr. Anfangsinvestition: <b>0 €</b> statt ${f(P.n * P.price)}. Bei ${c.u} von ${P.n} Maschinen ist SmartMill günstiger.</p></details>`
   );
 }
