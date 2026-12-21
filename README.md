@@ -18,7 +18,9 @@ Danach im Browser http://localhost:3000 öffnen. Anderen Port wählen: `PORT=808
 
 ## Aufbau
 
-- `public/index.html`: das komplette Portal (HTML, CSS und JavaScript in einer Datei, keine externen Abhängigkeiten)
+- `public/index.html`: Grundgerüst der Seite
+- `public/style.css`: Aussehen (Farben, Layout, Hell- und Dunkelmodus)
+- `public/app.js`: Daten, Berechnungen und alle Tabs (ohne externe Abhängigkeiten)
 - `server.js`: kleiner statischer Webserver
 
 ## Funktionen
