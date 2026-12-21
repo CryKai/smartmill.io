@@ -996,3 +996,15 @@ summary:focus-visible {
     transition: none !important;
   }
 }
+
+/* Kennzahlen: Die Zahlen stehen in jeder Kartenreihe auf gleicher Höhe, auch wenn eine Überschrift zweizeilig ist */
+.k {
+  display: grid;
+  grid-row: span 3;
+  grid-template-rows: subgrid;
+  row-gap: 0;
+  align-content: start;
+}
+.k > span {
+  align-self: end;
+}
